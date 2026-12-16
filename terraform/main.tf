@@ -20,7 +20,7 @@ resource "libvirt_volume" "base_image" {
   }
 
 }
-
+# Volume 
 resource "libvirt_volume" "os_disk" {
   name = "${var.volume_name}-${each.key}.qcow2"
   pool = var.pool_path
